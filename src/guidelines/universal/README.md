@@ -13,3 +13,4 @@
 {{#include M-REGULAR-FN.md}}
 {{#include M-DOCUMENTED-MAGIC.md}}
 {{#include M-LOG-STRUCTURED.md}}
+{{#include M-EXHAUSTIVE-MATCH.md}}

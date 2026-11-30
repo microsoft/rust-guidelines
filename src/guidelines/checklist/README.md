@@ -14,6 +14,7 @@
   - [ ] Prefer regular over associated functions ([M-REGULAR-FN])
   - [ ] Magic values are documented ([M-DOCUMENTED-MAGIC])
   - [ ] Use structured logging with message templates ([M-LOG-STRUCTURED])
+  - [ ] Use exhaustive match and destructuring ([M-EXHAUSTIVE-MATCH])
 - **Library / Interoperability**
   - [ ] Types are Send ([M-TYPES-SEND])
   - [ ] Native escape hatches ([M-ESCAPE-HATCHES])
