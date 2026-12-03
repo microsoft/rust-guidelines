@@ -28,6 +28,7 @@ redundant_imports = "warn"
 redundant_lifetimes = "warn"
 trivial_numeric_casts = "warn"
 unused_lifetimes = "warn"
+missing_docs = "warn"
 ```
 
 ### Clippy Lints
